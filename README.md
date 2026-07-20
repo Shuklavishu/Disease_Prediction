@@ -3,8 +3,7 @@
 A user-friendly web application built with Streamlit that predicts the likelihood of a disease based on key health metrics. This tool uses a pre-trained K-Nearest Neighbors (KNN) model to provide a quick risk assessment.
 
 
-[Streamlit](https://diseasepredictiondashboard.streamlit.app/)
-
+[Streamlit](https://diseaseprediction-a.streamlit.app/)
 ---
 
 ## 🚀 Features
